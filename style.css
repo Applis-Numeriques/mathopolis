@@ -295,7 +295,7 @@ body{background:#e4ebf0}
 .pbar{height:6px;background:#e4ebf0;border-radius:4px;overflow:hidden;margin-top:6px;width:100%}.pbar i{display:block;height:100%}
 .sect{color:#3f5870}
 @media (max-width:520px){.ptiles{grid-template-columns:1fr 1fr;gap:10px}.ptiles.c{gap:8px}.ptile{padding:10px}.ptile.c .pi svg{width:62px;height:62px}.ptile.c b{font-size:24px}.ptile .pi svg{width:50px;height:50px}.ptile b{font-size:15px}.ptile small{font-size:12px}}
-body{background:#dfe6ec url("papier.jpg") repeat;background-size:512px}
+body{background:linear-gradient(#c9d7e4 1px,transparent 1px) 0 0/100px 100px,linear-gradient(90deg,#c9d7e4 1px,transparent 1px) 0 0/100px 100px,linear-gradient(#dbe5ee 1px,transparent 1px) 0 0/20px 20px,linear-gradient(90deg,#dbe5ee 1px,transparent 1px) 0 0/20px 20px,#e8eef4;background-attachment:fixed}
 
 /* ---- pages de classe (ton de la classe) ---- */
 .chead{display:flex;align-items:center;gap:16px;background:#f7f9fb;border-radius:18px;padding:14px 18px;margin-bottom:16px;border-top:8px solid var(--hc);
@@ -382,3 +382,116 @@ main .card h2{color:var(--dc)}
 @media (max-width:759px){.xwrap.l .xhead{top:6px;left:6px;right:6px}.xwrap.l .xhead small{display:none}.xwrap.l .xhead b{font-size:13px}.xwrap.l .xhead>div:first-child{padding:4px 9px;border-top-width:3px;border-radius:10px}.xwrap.l .xbtns{gap:4px}.xwrap.l .xbtns button{min-width:34px;min-height:34px;font-size:13px;border-radius:9px}.xwrap.l .xmap{border-radius:12px}}
 .xhead small,.xbtns button{white-space:nowrap}
 @media (max-width:420px){.xhead small{font-size:11px}.xbtns button{min-width:40px;padding:0 6px}}
+
+/* ---- bascule téléphone / ordinateur ---- */
+.vsw{display:flex;gap:4px;background:rgba(255,255,255,.1);border-radius:999px;padding:3px}
+.vsw button{border:0;background:none;color:#cfdbe6;width:38px;height:34px;border-radius:999px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.vsw button.on{background:#f7f9fb;color:var(--navy)}
+.vsw button:focus-visible{outline:2px solid #7fc6d3;outline-offset:2px}
+html.vd main{max-width:1200px}
+html.vd .htop{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;align-items:stretch}
+html.vd .htop .hero{margin:0}html.vd .htop .xban{margin:0;min-height:100%}
+html.vd .htop+.sect{margin-top:22px}
+html.vm main{max-width:460px}
+html.vm .top{max-width:none}
+html.vm .pwrap{grid-template-columns:1fr}
+html.vm table.dt{font-size:14px}
+html.vm table.dt th,html.vm table.dt td{padding:4px 6px}
+html.vm .steps,html.vm .levels{grid-template-columns:1fr}
+html.vm .big{font-size:34px}
+html.vm .tiles{gap:10px}
+html.vm .tile{min-height:108px;padding:14px 12px}
+html.vm .tile b{font-size:16px;padding-right:30px}
+html.vm .tile .ic{font-size:30px;top:6px;right:6px}
+html.vm .tile.act .ic{font-size:26px}
+html.vm .legend span{font-size:13px;padding:3px 8px}
+html.vm .hero{padding:16px}
+html.vm .hero h1{font-size:24px}
+html.vm .hero svg{width:62px;height:62px}
+html.vm h1{font-size:24px}
+html.vm .calc{font-size:42px}
+html.vm .errs{columns:1}
+html.vm .fab b{display:none}
+html.vm .fab{padding:6px}
+html.vm .msg .bub{font-size:15px}
+html.vm .msg .av{width:32px;height:32px}
+html.vm .msg .av svg{width:24px;height:24px}
+html.vm .msg{gap:6px}
+html.vm .card.chat{padding:12px}
+html.vm .ctile b{font-size:24px}
+html.vm .ctiles{gap:8px}
+html.vm .pced{grid-template-columns:1fr}
+html.vm .ori.c{width:38px;height:38px}
+html.vm .tile .ic.o{width:44px;height:44px}
+html.vm .ori.c{width:44px;height:44px;padding:5px}
+html.vm .tile .ic.o{width:50px;height:50px;padding:6px}
+html.vm .tile .ic.o{position:static;width:44px;height:44px;padding:5px;margin-bottom:8px}
+html.vm .tile:has(.ic.o) b{padding-right:0}
+html.vm .ptiles{grid-template-columns:1fr 1fr;gap:10px}
+html.vm .ptiles.c{gap:8px}
+html.vm .ptile{padding:10px}
+html.vm .ptile.c .pi svg{width:62px;height:62px}
+html.vm .ptile.c b{font-size:24px}
+html.vm .ptile .pi svg{width:50px;height:50px}
+html.vm .ptile b{font-size:15px}
+html.vm .ptile small{font-size:12px}
+html.vm .chead{padding:12px 14px;gap:12px}
+html.vm .chead .cho svg{width:56px;height:56px}
+html.vm .chead h1{font-size:21px}
+html.vm .tools button b{display:none}
+html.vm .tools button{padding:8px 12px}
+html.vm .calc{right:12px;bottom:78px}
+html.vm .drh b{display:none}
+html.vm .ckeys button{min-height:38px;font-size:16px}
+html.vm .ckeys{gap:5px}
+html.vm .cscr{min-height:54px;padding:6px 10px}
+html.vm #cres{font-size:21px}
+html.vm .calc{padding:8px}
+html.vm .xban{min-height:120px}
+html.vm .xban .xbt b{font-size:22px}
+html.vm .xban .xbf svg{width:56px;height:62px}
+html.vm .xhead b{font-size:16px}
+html.vm .xwrap.l .xhead{top:6px;left:6px;right:6px}
+html.vm .xwrap.l .xhead small{display:none}
+html.vm .xwrap.l .xhead b{font-size:13px}
+html.vm .xwrap.l .xhead>div:first-child{padding:4px 9px;border-top-width:3px;border-radius:10px}
+html.vm .xwrap.l .xbtns{gap:4px}
+html.vm .xwrap.l .xbtns button{min-width:34px;min-height:34px;font-size:13px;border-radius:9px}
+html.vm .xwrap.l .xmap{border-radius:12px}
+html.vm .xhead small{font-size:11px}
+html.vm .xbtns button{min-width:40px;padding:0 6px}
+.top .who{max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:440px){.top{gap:6px;padding:8px 8px}.top .logo{font-size:17px;gap:5px}.top .logo svg{width:30px;height:30px}.vsw button{width:32px;height:32px}.top .who{padding:6px 9px;max-width:84px}.top .back{min-width:38px}}
+/* ---- leçons enrichies ---- */
+.lt{border-collapse:collapse;margin:10px 0 4px;font-size:16px;background:#fff;min-width:200px}
+.lt th,.lt td{border:1.5px solid #b9c7d3;padding:6px 12px;text-align:center}
+.lt th{background:var(--dcl);color:var(--navy);font-weight:700}
+.lt td.h,.lt .h{background:#fff6d6;font-weight:700}
+.cap{font-size:14px;color:var(--gray);margin:2px 0 8px}
+.meth{background:#eef4f8;border-left:5px solid var(--dc);border-radius:10px;padding:10px 14px;margin:10px 0}
+.meth ol{margin:6px 0 0;padding-left:22px}.meth li{margin:3px 0}
+.att{background:#fdecea;border-left:5px solid #b42318;border-radius:10px;padding:10px 14px;margin:10px 0}
+.tip{background:#e2f4f6;border-left:5px solid #157a8a;border-radius:10px;padding:10px 14px;margin:10px 0}
+.c2{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+@media (max-width:620px){.c2{grid-template-columns:1fr}}
+html.vm .c2{grid-template-columns:1fr}
+.fig{margin:10px 0;text-align:center}.fig figcaption{font-size:14px;color:var(--gray);margin-top:2px}
+.scr{display:flex;flex-direction:column;align-items:flex-start;gap:3px;margin:10px 0;font-size:15px;font-weight:600}
+.scr .b{display:inline-block;color:#fff;border-radius:6px;padding:6px 12px;box-shadow:0 2px 0 rgba(0,0,0,.18);line-height:1.5}
+.scr .b.hat{border-radius:18px 18px 6px 6px;padding-top:10px}
+.scr .cb{display:flex;flex-direction:column;align-items:flex-start}
+.scr .in{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:3px 0 3px 16px;border-left:14px solid;margin:0}
+.scr .b.end{width:70px;height:12px;padding:0;border-radius:0 0 6px 6px}
+.scr .b.mid{border-radius:0 6px 6px 0}
+.scr i.v{font-style:normal;background:#fff;color:#333;border-radius:999px;padding:0 9px;margin:0 2px}
+.scr i.cd{font-style:normal;background:rgba(0,0,0,.18);border-radius:4px;padding:0 8px;margin:0 2px}
+.scr .ev{background:#9c7300}.scr .in.ev{border-color:#9c7300}
+.scr .mo{background:#3a68bd}.scr .in.mo{border-color:#3a68bd}
+.scr .ap{background:#7448c2}.scr .so{background:#a83ea8}
+.scr .ct{background:#b56400}.scr .in.ct{border-color:#b56400}
+.scr .ca{background:#237a9e}.scr .op{background:#2c7d2c}.scr .va{background:#b8530a}.scr .st{background:#0a7a60}.scr .my{background:#b8335f}
+.pose{font-family:"Courier New",monospace;font-size:19px;font-weight:700;background:#fff;border:1.5px solid #b9c7d3;border-radius:10px;padding:10px 16px;display:inline-block;margin:8px 0;line-height:1.35}
+.scr{max-width:100%}.scr .cb,.scr .in{max-width:100%}.scr .b{max-width:100%;overflow-wrap:anywhere}
+html.vm .lt{font-size:14px}html.vm .lt th,html.vm .lt td{padding:5px 6px}
+@media (max-width:620px){.lt{font-size:14px}.lt th,.lt td{padding:5px 6px}}
+.fig svg[viewBox],.card>svg{display:block;margin:6px auto}
